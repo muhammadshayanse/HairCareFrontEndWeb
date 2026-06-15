@@ -1,0 +1,258 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+  box-sizing: border-box;
+  --swiper-theme-color: #bf925b;
+}
+
+/* .........HEADER START......... */
+header nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  height: 8vh;
+  align-content: center;
+  align-items: center;
+  white-space: nowrap;
+  background-color: #333333;
+  position: fixed;
+  top: 0;
+  z-index: 2;
+}
+nav #nav-logo h2 {
+  padding-top: 10px;
+  margin-left: 5vw;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+nav #nav-links ul {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  padding-top: 20px;
+  margin-right: 60px;
+}
+#nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+}
+#nav-links a:hover {
+  color: #bf925b;
+}
+#mobile-menu {
+  display: none;
+}
+/* .........HEADER END......... */
+
+/* .........SECTIONS START......... */
+
+/* SECTION 1 START*/
+#section-1 {
+  width: 100%;
+  height: 95vh;
+  background-image: url(./GALLERY/IMAGES/SECTION-1-IMAGES/section-1.jpg);
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+}
+#section-1 #overlay-1 {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.485);
+}
+#section-1 #content-1 {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   position: relative;
+   top: 70%;
+}
+#con-1-h1 {
+  color: white;
+  font-size: 60px;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+#content-1 a {
+  text-decoration: none;
+  color: #bf925b;
+  text-transform: uppercase;
+}
+#con-1-h5 {
+  color: white;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 15px;
+  display: flex;
+  gap: 5px;
+}
+/* SECTION 1 END*/
+
+
+/* SECTION 2 START */
+#section-2 {
+  width: 100%;
+}
+#contents-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.work {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.work img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #caa26a86;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  opacity: 0;
+  transition: 0.4s;
+}
+.work:hover .overlay {
+  opacity: 1;
+}
+.icon-2 {
+  border-radius: 50px;
+  border: 1px solid white;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  right: 2px;
+  top: 10px;
+}
+
+.span-2 {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+}
+.anchor-2 {
+  position: absolute;
+  left: 10px;
+  transform: rotate(270deg);
+  color: white;
+  text-decoration: none;
+}
+/* SECTION 6 END */
+/* .........SECTIONS END......... */
+
+
+
+/* .........FOOTER START......... */
+footer {
+  width: 100%;
+  background-color: #333333;
+  color: white;
+  padding: 40px 40px;
+  line-height: 30px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+footer #foot {
+  display: grid;
+  gap: 40px;
+  grid-template-columns: 1fr 1fr 0.5fr 1fr;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+#foot #haircare {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  height: 100%;
+}
+#haircare #foot-icons-part1 {
+  display: flex;
+  gap: 1rem;
+  text-align: center;
+}
+#haircare .ico {
+  display: inline-block;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  background-color: rgba(128, 128, 128, 0.297);
+  font-size: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#foot #information {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: start;
+  height: 100%;
+  line-height: 60px;
+}
+#foot #links {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: flex-start;
+  width: 100%;
+  line-height: 40px;
+}
+#foot #have {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: start;
+  width: 100%;
+  line-height: 60px;
+}
+#foot a {
+  text-decoration: none;
+  color: white;
+  color: #bdbdbd;
+}
+#foot .anchor-foot:hover {
+  color: #bf925b;
+}
+.anchor-foot {
+  font-weight: 600;
+  font-size: 16px;
+}
+.p-foot {
+  font-size: 17px;
+  color: #bdbdbd;
+  font-weight: 700;
+}
+#center {
+  text-align: center;
+  padding-top: 40px;
+}
+.h2-foot {
+  font-weight: 700;
+}
+i {
+  color: white;
+}
+/* .........FOOTER END......... */

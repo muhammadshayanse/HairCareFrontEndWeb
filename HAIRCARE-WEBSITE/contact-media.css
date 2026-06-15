@@ -1,0 +1,125 @@
+/* ......MEDIA QUERIES...... */
+
+/* .........HEADER START......... */
+
+@media (max-width: 960px) {
+  header nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 25px;
+    height: 8vh;
+  }
+  #nav-links {
+    display: none;
+  }
+  #nav-logo {
+    position: relative;
+    bottom: 15px;
+    margin-left: 0vw;
+  }
+#mobile-menu {
+    display: flex;
+    justify-content: end;
+    margin-bottom: 3vh;
+  }
+  #mobile-menu i {
+    color: gray;
+    font-size: 20px;
+  }
+  
+  #mobile-menu-button {
+    background: transparent;
+    border: none;
+    color: gray;
+    font-size: 20px;
+  }
+  #staticBackdrop{
+    width: 100%;
+    background-color: #333333;
+    color: white;
+  }
+  .offcanvas-body {
+    line-height: 50px;
+  }
+  .offcanvas-body a {
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+     
+  }
+  .offcanvas-body a:hover {
+    color: #bf925b;
+  }
+  .offcanvas-header {
+    background-color: rgb(184, 184, 184);
+  }
+}
+@media (max-width:270px) {
+  header nav {
+    display: flex;
+    flex-direction: column; 
+  }
+  #mobile-menu {
+    position: absolute;
+    top: 6vh;
+  }
+}
+
+
+/* .........HEADER END......... */
+
+
+/* .........SECTIONS START......... */
+
+/* SECTION 2 START*/
+
+@media (min-width: 768px) {
+  #section-2 {
+    flex-direction: row;
+    padding: 2.5rem 5rem;
+  }
+}
+
+
+@media (min-width: 768px) {
+  .form-container {
+    width: 50%;
+  }
+}
+@media (min-width: 768px) {
+  .image-container {
+    display: flex;
+    width: 50%;
+  }
+}
+
+.image-container img {
+  max-width: 400px;
+  width: 100%;
+  height: auto;
+}
+/* SECTION 2 END*/
+/* .........SECTIONS END......... */
+
+
+/* .........FOOTER START......... */
+@media (max-width: 910px) {
+  footer {
+    width: 100%;
+  }
+  footer #foot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 700px) {
+  footer {
+    width: 100%;
+    padding-left: 0px;
+  }
+  footer #foot {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+/* .........FOOTER........*/

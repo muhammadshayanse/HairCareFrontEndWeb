@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>E-PROJECT SEMESTER 1</title>
+    <link rel="stylesheet" href="blog.css" />
+    <link rel="stylesheet" href="blog-media.css" />
+    <!-- BOOTSTRAP CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+     <!-- BOOTSTRAP ICON CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- ICON CDN (FONT AWESOME) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- ICON CDN (LINE ICONS) -->
+    <link href="https://cdn.lineicons.com/5.0/lineicons.css" rel="stylesheet" />
+    <!-- SWIP JS CDN (FOR SLIDER) -->
+     <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <!-- .........HEADER START......... -->
+    <header>
+      <nav>
+        <div id="nav-logo">
+          <h2>
+            <img
+              src="./BLOG/LOGOS/LOGO-1.png" 
+              alt="logo"
+              width="45px"
+            /><span>Haircare</span>
+          </h2>
+        </div>
+        <div id="nav-links">
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="blog.html" style="color: #bf925b;">BLOG</a></li>
+          </ul>
+        </div>
+       <div id="mobile-menu">
+        <button id="mobile-menu-button" class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop"
+          aria-controls="staticBackdrop">
+          <i class="fa-solid fa-bars"></i>Menu
+        </button>
+
+        <div class="offcanvas offcanvas-start" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop"
+          aria-labelledby="staticBackdropLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="staticBackdropLabel" style="color: black; font-weight: 700; font-size: 25px;"><img src="./HOME/LOGOS/LOGO-1.png" alt="" width="50px">Haircare</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <div>
+             <li><a href="index.html">HOME</a></li>
+          <li><a href="services.html">SERVICES</a></li>
+          <li><a href="gallery.html">GALLERY</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="blog.html" style="color: #bf925b;">BLOG</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+            </div>
+          </div>
+        </div>
+      </div>
+      </nav>
+    </header>
+    <!-- .........HEADER END......... -->
+
+
+    <!-- .........SECTIONS START.........  -->
+    <section>
+      <!-- SECTION 1 START -->
+      <div id="section-1">
+      <div id="overlay-1">
+        <div id="content-1">
+          <h1 id="con-1-h1">Blog</h1>
+          <h5 id="con-1-h5">
+            <a href="./index.html">Home &rarr;</a>Blog &rarr;
+          </h5>
+        </div>
+      </div>
+       </div>
+      <!-- SECTION 1 END -->
+      </section>
+
+      <div class="container">
+
+        <!-- LEFT BLOG AREA -->
+        <div class="posts">
+
+            <div class="post">
+                <div class="post-img">
+                    <img src="./BLOG/IMAGES/SECTION-2-IMAGES/work-1.jpg" alt="Haircut" width="">
+                </div>
+                <div class="post-content">
+                    <span class="meta">Sept 12, 2026 • Admin</span>
+                    <h2>Healthy Hair Starts With Proper Care</h2>
+                    <p>
+                        Taking care of your hair is essential for maintaining its strength, shine,
+                        and overall health. Daily exposure to pollution, heat styling, and harsh
+                        products can damage your hair over time.
+                    </p>
+
+                    <a href="post.html" id="btn">Read more</a>
+                </div>
+            </div>
+
+            <div class="post">
+                <div class="post-img">
+                    <img src="./BLOG/IMAGES/SECTION-2-IMAGES/work-2.jpg" alt="Hair wash">
+                </div>
+                <div class="post-content">
+                    <span class="meta">Sept 10, 2026 • Admin</span>
+                    <h2>Best Hair Oils for Faster Growth</h2>
+                    <p>
+                        Healthy hair requires proper care and the right routine. In this article,
+                        we share simple hair care tips to keep your hair strong, smooth, and shiny.
+                    </p>
+
+                    <a href="post.html" id="btn">Read more</a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="widget">
+                <input type="text" placeholder="Search...">
+            </div>
+
+            <div class="widget">
+                <h3>Categories</h3>
+                <ul>
+                    <li>Hair Care <span>(12)</span></li>
+                    <li>Hair Growth <span>(22)</span></li>
+                    <li>Hair Fall <span>(37)</span></li>
+                    <li>Natural Oils <span>(42)</span></li>
+                    <li>Beauty Tips <span>(14)</span></li>
+                </ul>
+            </div>
+
+        </aside>
+
+    </div>
+    <div class="blog-wrapper">
+
+        <!-- LEFT MAIN POSTS -->
+        <div class="blog-posts">
+
+            <div class="post">
+                <div class="post-img">
+                    <img src="./BLOG/IMAGES/SECTION-2-IMAGES/work-3.jpg" alt="">
+                </div>
+
+                <div class="post-content">
+                    <span class="meta">SEPT. 12, 2026 &nbsp; ADMIN &nbsp; 3</span>
+
+                    <h2>Even the all-powerful Pointing has no control about the blind texts</h2>
+
+                    <p>
+                        Far far away, behind the word mountains, far from the countries
+                        Vokalia and Consonantia, there live the blind texts.
+                    </p>
+
+                    <a href="post.html" id="btn">Read more</a>
+                </div>
+            </div>
+
+            <div class="post">
+                <div class="post-img">
+                    <img src="./BLOG/IMAGES/SECTION-2-IMAGES/work-4.jpg" alt="">
+                </div>
+
+                <div class="post-content">
+                    <span class="meta">SEPT. 12, 2026 &nbsp; ADMIN &nbsp; 3</span>
+
+                    <h2>Even the all-powerful Pointing has no control about the blind texts</h2>
+
+                    <p>
+                        Far far away, behind the word mountains, far from the countries
+                        Vokalia and Consonantia, there live the blind texts.
+                    </p>
+
+                    <a href="post.html" id="btn">Read more</a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="sidebar">
+
+            <h3>Recent Blog</h3>
+
+            <div class="recent-post">
+                <img src="./BLOG/IMAGES/SECTION-2-IMAGES/work-1.jpg">
+                <div>
+                    <p>Even the all-powerful Pointing has no control</p>
+                    <span>Sept. 12, 2026 • Admin</span>
+                </div>
+            </div>
+
+            <div class="recent-post">
+                <img src="./BLOG/IMAGES/SECTION-2-IMAGES/work-2.jpg">
+                <div>
+                    <p>Even the all-powerful Pointing has no control</p>
+                    <span>Sept. 12, 2026 • Admin</span>
+                </div>
+            </div>
+            <div class="recent-post">
+                <img src="./BLOG/IMAGES/SECTION-2-IMAGES/work-3.jpg">
+                <div>
+                    <p>Even the all-powerful Pointing has no control</p>
+                    <span>Sept. 12, 2026 • Admin</span>
+                </div>
+            </div>
+
+        </aside>
+
+    </div>
+    <div class="blog-page">
+        <!-- LEFT BLOGS -->
+        <div class="blogs">
+
+            <div class="post">
+                <div class="post-img">
+                    <img src="./BLOG/IMAGES/SECTION-2-IMAGES/work-5.jpg" alt="">
+                </div>
+
+                <div class="post-content">
+                    <span class="meta">SEPT. 12, 2026 &nbsp; ADMIN &nbsp; 3</span>
+
+                    <h2>Even the all-powerful Pointing has no control about the blind texts</h2>
+
+                    <p>
+                        Far far away, behind the word mountains, far from the countries
+                        Vokalia and Consonantia, there live the blind texts.
+                    </p>
+
+                    <a href="post.html" id="btn">Read more</a>
+                </div>
+            </div>
+
+            <div class="post">
+                <div class="post-img">
+                    <img src="./BLOG/IMAGES/SECTION-2-IMAGES/work-6.jpg" alt="">
+                </div>
+
+                <div class="post-content">
+                    <span class="meta">SEPT. 12, 2026 &nbsp; ADMIN &nbsp; 3</span>
+
+                    <h2>Even the all-powerful Pointing has no control about the blind texts</h2>
+
+                    <p>
+                        Far far away, behind the word mountains, far from the countries
+                        Vokalia and Consonantia, there live the blind texts.
+                    </p>
+
+                    <a href="post.html" id="btn">Read more</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDEBAR -->
+        <div class="sidebar">
+
+            <div class="side-box">
+                <h3>Tag Cloud</h3>
+                <div class="tag-cloud">
+                    <a href="#">Donate</a>
+                    <a href="#">Charity</a>
+                    <a href="#">Non-Profit</a>
+                    <a href="#">Organization</a>
+                    <a href="#">Child</a>
+                    <a href="#">Abuse</a>
+                    <a href="#">Help</a>
+                    <a href="#">Volunteer</a>
+                </div>
+
+            </div>
+
+            <div class="side-box">
+                <h3>Essential Hair Care</h3>
+                <p>
+                    Hair care plays an important role in keeping your hair healthy and stylish. Using the right
+                    products, regular trims, and proper care helps prevent damage and adds natural shine. A simple
+                    routine can make your hair strong, smooth, and beautiful.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="pagination">
+        <a href="#" class="prev">&lsaquo;</a>
+        <a href="#" class="active">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">4</a>
+        <a href="#">5</a>
+        <a href="#" class="next">&rsaquo;</a>
+    </div>
+    <!-- .........SECTIONS END.........  -->
+
+
+        <!-- .........FOOTER START......... -->
+    <footer>
+      <div id="foot">
+        <div id="haircare">
+          <h2 class="h2-foot">HAIRCARE</h2>
+          <p class="p-foot">
+            Far far away, behind the word mountains,<br />
+            far from the countries Vokalia and Consonantia,<br />
+            there live the blind texts.
+          </p>
+          <div id="foot-icons-part1">
+            <div class="ico">
+             <a href="#"><i class="fa-brands fa-twitter"></i></a> 
+            </div>
+            <div class="ico">
+             <a href="#"><i class="fa-brands fa-facebook-f"></i></a> 
+            </div>
+            <div class="ico">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        <div id="information">
+          <h2 class="h2-foot">INFORMATION</h2>
+          <ul>
+            <li><a href="#" class="anchor-foot">FAQs</a></li>
+            <li><a href="#" class="anchor-foot">Privacy</a></li>
+            <li><a href="#" class="anchor-foot">Terms Condition</a></li>
+          </ul>
+        </div>
+        <div id="links">
+          <h2 class="h2-foot">LINKS</h2>
+          <ul>
+            <li><a href="index.html" class="anchor-foot" style="color: #bf925b;">Home</a></li>
+            <li><a href="services.html" class="anchor-foot">Services</a></li>
+            <li><a href="gallery.html" class="anchor-foot">Gallery</a></li>
+            <li><a href="about.html" class="anchor-foot">About</a></li>
+            <li><a href="contact.html" class="anchor-foot">Contact</a></li>
+            <li><a href="blog.html" class="anchor-foot">Blog</a></li>
+          </ul>
+        </div>
+        <div id="have">
+          <h2 class="h2-foot">HAVE A QUESTIONS?</h2>
+          <ul>
+            <li>
+               <i class="bi bi-geo-alt-fill"></i> Aptech IIC Karachi , Pakistan
+            </li>
+            <li><a href="#"><i class="fa-solid fa-phone"></i>  +92-349-2467804</li>
+            <div id="no" style="white-space: nowrap"></a>
+              <li>
+                <a href="#" style="text-transform: lowercase;"><i class="fa-solid fa-envelope"></i>  shayandeveloper01@gmail.com</a>
+              </li>
+            </div>
+          </ul>
+        </div>
+      </div>
+      <div id="center">
+        <p>
+          Copyright ©2025 All rights reserved | This template is made with
+          &hearts; by Colorlib
+        </p>
+      </div>
+    </footer>
+    <!-- .........FOOTER END......... -->
+   
+    <!-- BOOTSTRAP SCRIPT -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <!-- SWIP JS SCRIPT (FOR SLIDER) -->
+     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+     <!-- GSAP JS (FOR ANIMATION) -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+     <!-- SCROLL TRIGGER JS (FOR ANIMATION) -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+     <!-- JS FILE -->
+     <script src="blog.js"></script>
+  </body>
+</html>

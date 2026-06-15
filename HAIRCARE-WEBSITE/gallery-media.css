@@ -1,0 +1,129 @@
+/* ......MEDIA QUERIES...... */
+
+/* .........HEADER START......... */
+
+@media (max-width: 960px) {
+  header nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 25px;
+    height: 8vh;
+  }
+  #nav-links {
+    display: none;
+  }
+  #nav-logo {
+    position: relative;
+    bottom: 15px;
+    margin-left: 0vw;
+  }
+#mobile-menu {
+    display: flex;
+    justify-content: end;
+    margin-bottom: 3vh;
+  }
+  #mobile-menu i {
+    color: gray;
+    font-size: 20px;
+  }
+  
+  #mobile-menu-button {
+    background: transparent;
+    border: none;
+    color: gray;
+    font-size: 20px;
+  }
+  #staticBackdrop{
+    width: 100%;
+    background-color: #333333;
+    color: white;
+  }
+  .offcanvas-body {
+    line-height: 50px;
+  }
+  .offcanvas-body a {
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+     
+  }
+  .offcanvas-body a:hover {
+    color: #bf925b;
+  }
+  .offcanvas-header {
+    background-color: rgb(184, 184, 184);
+  }
+}
+@media (max-width:270px) {
+  header nav {
+    display: flex;
+    flex-direction: column; 
+  }
+  #mobile-menu {
+    position: absolute;
+    top: 6vh;
+  }
+}
+
+
+/* .........HEADER END......... */
+
+/* .........SECTIONS START......... */
+
+/* SECTION 1 START*/
+
+/* SECTION 1 END*/
+
+/* SECTION 2 START*/
+@media (max-width:1030px) {
+  #section-2 {
+    height: 100%;
+  }
+  #contents-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100%;
+  }
+  
+}
+@media (max-width:800px) {
+  #section-2 {
+    height: 100%;
+  }
+  #contents-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+    #center-2 {
+    width: 90%;
+    text-align: center;
+    margin: auto;
+  }
+  
+}
+/* SECTION 2 END*/
+
+/* .........SECTIONS END......... */
+
+
+/* .........FOOTER START......... */
+@media (max-width: 910px) {
+  footer {
+    width: 100%;
+  }
+  footer #foot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 700px) {
+  footer {
+    width: 100%;
+    padding-left: 0px;
+  }
+  footer #foot {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+/* .........FOOTER........*/

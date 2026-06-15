@@ -1,0 +1,217 @@
+/* ......MEDIA QUERIES...... */
+
+/* .........HEADER START......... */
+
+@media (max-width: 960px) {
+  header nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 25px;
+    height: 8vh;
+  }
+  #nav-links {
+    display: none;
+  }
+  #nav-logo {
+    position: relative;
+    bottom: 15px;
+    margin-left: 0vw;
+  }
+#mobile-menu {
+    display: flex;
+    justify-content: end;
+    margin-bottom: 3vh;
+  }
+  #mobile-menu i {
+    color: gray;
+    font-size: 20px;
+  }
+  
+  #mobile-menu-button {
+    background: transparent;
+    border: none;
+    color: gray;
+    font-size: 20px;
+  }
+  #staticBackdrop{
+    width: 100%;
+    background-color: #333333;
+    color: white;
+  }
+  .offcanvas-body {
+    line-height: 50px;
+  }
+  .offcanvas-body a {
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+     
+  }
+  .offcanvas-body a:hover {
+    color: #bf925b;
+  }
+  .offcanvas-header {
+    background-color: rgb(184, 184, 184);
+  }
+}
+@media (max-width:270px) {
+  header nav {
+    display: flex;
+    flex-direction: column; 
+  }
+  #mobile-menu {
+    position: absolute;
+    top: 6vh;
+  }
+}
+
+
+/* .........HEADER END......... */
+
+/* .........SECTIONS START......... */
+
+/* SECTION 1 START*/
+
+/* SECTION 1 END*/
+
+/* SECTION 2 START*/
+@media (min-width:651px) and (max-width: 900px) {
+  #section-2 {
+    width: 100%;
+    height: 100vh;
+    
+  }
+  #contents-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-left: 10vw;
+  }
+}
+@media (max-width:650px) {
+  #section-2 {
+    width: 100%;
+    height: 150vh;
+
+  }
+  #center-2 {
+    width: 90%;
+    text-align: center;
+    margin: auto;
+  
+  }
+  #contents-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .con-2 {
+    margin: auto;
+  }
+}
+/* SECTION 2 END*/
+
+/* SECTION 3 START*/
+@media (max-width:1000px) {
+  #form-box {
+    width: 80%;
+  }
+  
+}
+@media (max-width:650px) {
+  #section-3 {
+    height: 160vh;
+  }
+  
+  #center-3 {
+    width: 90%;
+    text-align: center;
+    margin: auto;
+  }
+  #form-box {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+  }
+}
+@media (max-width:700px) {
+  #section-3 {
+    width: 100%;
+  }
+  
+}
+
+/* SECTION 3 END*/
+
+/* SECTION 4 START*/
+@media (max-width:1030px) {
+  #section-4 {
+    width: 100%;
+    height: 100%;
+    margin-bottom: 10vh;
+  }
+  #center-4 {
+    width: 90%;
+    text-align: center;
+    margin: auto;
+  }
+  #contents-4 {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .box {
+    width: 80%;
+    margin-left: 5vw;
+    margin-top: 5vh;
+  }
+  .btn-4 {
+    position: absolute;
+    left: 30%;
+  }
+  
+}
+@media (max-width:602px) {
+  #section-4 {
+    width: 100%;
+    height: 120%;
+  }
+  #contents-4 {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+  }  
+  .box {
+    width: 90%;
+  }
+  .btn-4 {
+    position: absolute;
+    left: 35%;
+  }
+}
+/* SECTION 4 END*/
+
+/* .........SECTIONS END......... */
+
+
+
+
+/* .........FOOTER START......... */
+@media (max-width: 910px) {
+  footer {
+    width: 100%;
+  }
+  footer #foot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 700px) {
+  footer {
+    width: 100%;
+    padding-left: 0px;
+  }
+  footer #foot {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+/* .........FOOTER........*/
